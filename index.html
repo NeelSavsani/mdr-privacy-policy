@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Master Document Reader</title>
+  <meta name="description" content="Privacy Policy for Master Document Reader Android &amp; mobile application." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f3f5f9;
+      --text: #111827;
+      --muted: #5b626e;
+      --border: rgba(118, 122, 127, 0.24);
+      --accent: #1895ff;
+      --accent-soft: rgba(24, 149, 255, 0.1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171b23;
+        --surface: #212630;
+        --text: #f3f4f6;
+        --muted: #a3abb6;
+        --border: rgba(255, 255, 255, 0.1);
+        --accent: #1895ff;
+        --accent-soft: rgba(24, 149, 255, 0.16);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 40px 20px 32px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    main {
+      padding: 32px 20px 64px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 0 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 18px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .summary-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .summary-item span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">Master Document Reader</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Effective Date: December 23, 2026 &nbsp;|&nbsp;
+        Last Updated: December 23, 2026 &nbsp;|&nbsp;
+        Developer: Neel Savsani
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section>
+        <p>
+          This Privacy Policy explains how <strong>Master Document Reader</strong>
+          (package name: <code>com.neelsavsani.masterdocumentreader.masterdocumentreader</code>),
+          developed by <strong>Neel Savsani</strong> (“we”, “our”, or “us”), handles
+          information when you use our mobile application (“the App”).
+        </p>
+
+        <div class="summary-grid">
+          <div class="summary-item">
+            <strong>Local Document Processing</strong>
+            <span>Your PDFs, Word, Excel, PowerPoint, and text files stay on your device. We do not upload your documents to our servers.</span>
+          </div>
+          <div class="summary-item">
+            <strong>Offline OCR</strong>
+            <span>Text recognition runs strictly on-device using bundled Google ML Kit models.</span>
+          </div>
+          <div class="summary-item">
+            <strong>Ads &amp; Diagnostics</strong>
+            <span>The App displays Google AdMob ads and may use Sentry (without PII) for crash diagnostics when configured.</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>1. Information We Access and How We Use It</h2>
+
+        <h3>a) Device Storage &amp; Documents</h3>
+        <p>
+          To function as a document reader and editor, the App requests storage permissions
+          (<code>MANAGE_EXTERNAL_STORAGE</code> on Android 11+, or <code>READ_EXTERNAL_STORAGE</code>
+          / <code>WRITE_EXTERNAL_STORAGE</code> on older Android versions). This access is used solely to:
+        </p>
+        <ul>
+          <li>Scan, list, search, and open supported documents on your device (PDF, Word, Excel, PPT, TXT, and related formats).</li>
+          <li>Edit, annotate, fill &amp; sign, merge, split, compress, convert, rename, print, and share files at your request.</li>
+          <li>Move deleted files into the in-app Recycle Bin or restore/permanently delete them.</li>
+        </ul>
+        <p>
+          <strong>We do not collect, transmit, or store the contents of your documents on any external server.</strong>
+        </p>
+
+        <h3>b) In-App Recycle Bin &amp; Local Preferences</h3>
+        <ul>
+          <li>Files moved to the Recycle Bin are stored locally in app-private storage (not visible to standard file managers) together with minimal metadata (original file name, original path, size, and deletion timestamp).</li>
+          <li>Items in the Recycle Bin are automatically purged after <strong>30 days</strong>, or earlier when you permanently delete them.</li>
+          <li>App preferences such as selected theme, language, onboarding completion, bookmarks, and recently opened file references are stored locally on your device using Android/iOS app storage and <code>SharedPreferences</code>.</li>
+        </ul>
+
+        <h3>c) Camera Access</h3>
+        <p>
+          The App requests camera permission (<code>CAMERA</code>) only when you choose the
+          <strong>Scan to PDF</strong> feature. Captured images remain on your device to create PDFs
+          and are never uploaded to our servers.
+        </p>
+
+        <h3>d) On-Device Text Recognition (OCR)</h3>
+        <p>
+          When editing text in PDFs or converting documents, the App uses bundled, on-device
+          <strong>Google ML Kit Text Recognition</strong> models (Latin, Chinese, Devanagari,
+          Japanese, and Korean). All recognition is performed locally on your device, and no
+          document text or images are sent to Google or our servers.
+        </p>
+
+        <h3>e) No Account Required</h3>
+        <p>
+          Master Document Reader does not require user registration, login, or account creation,
+          and we do not directly collect your name, phone number, or postal address.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Third-Party Services &amp; Data Collection</h2>
+        <p>
+          While your documents stay private on your device, the App integrates the following
+          third-party services to support advertising and app stability:
+        </p>
+
+        <h3>a) Google AdMob (Advertising)</h3>
+        <p>
+          The App displays banner advertisements served by <strong>Google AdMob</strong>
+          (Google Mobile Ads SDK). Google AdMob and its partners may collect and process
+          information such as:
+        </p>
+        <ul>
+          <li>Device advertising identifier (e.g., Android Advertising ID via <code>com.google.android.gms.permission.AD_ID</code>).</li>
+          <li>IP address (which may be used to estimate general/coarse location).</li>
+          <li>Device model, OS version, screen size, and language settings.</li>
+          <li>Ad interaction and performance data (impressions, clicks, and diagnostics).</li>
+        </ul>
+        <p>
+          For more details on how Google collects and uses data, visit:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Apps</a></li>
+        </ul>
+
+        <h3>b) Sentry (Crash Reporting &amp; Diagnostics)</h3>
+        <p>
+          Release builds configured with a Sentry DSN may use <strong>Sentry</strong> to detect
+          crashes and performance issues. Sentry is initialized with
+          <code>sendDefaultPii = false</code> to avoid sending personally identifiable information.
+          Crash reports may include error stack traces, app version, device model, and OS version—never
+          your document contents.
+        </p>
+        <ul>
+          <li><a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Sentry Privacy Policy</a></li>
+        </ul>
+
+        <h3>c) External Links &amp; Apps</h3>
+        <p>
+          The App includes optional actions to share files, send feedback via your email app,
+          or open linked apps on the Google Play Store. Those external apps and services are
+          governed by their own privacy policies.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Permissions Summary</h2>
+        <div class="card">
+          <ul>
+            <li><strong>Storage / All Files Access</strong>: Read, organize, edit, save, delete, and restore documents stored on your device.</li>
+            <li><strong>Camera</strong>: Capture document pages for Scan to PDF.</li>
+            <li><strong>Internet &amp; Network State</strong>: Load Google AdMob banner ads, send optional anonymized crash reports, and open external links.</li>
+            <li><strong>Advertising ID (AD_ID / AdServices)</strong>: Used by Google AdMob to deliver, measure, and prevent fraud in ads.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Documents &amp; Local Data</strong>: Stored locally until you delete them or uninstall the App.</li>
+          <li><strong>Recycle Bin</strong>: Automatically cleared 30 days after deletion, or immediately when you choose <em>Delete Permanently</em>.</li>
+          <li><strong>App Preferences, Bookmarks &amp; Recents</strong>: Removed when you clear the App’s storage or uninstall the App.</li>
+          <li><strong>Third-Party Data</strong>: Retained by Google AdMob and Sentry according to their respective retention policies.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Your Privacy Choices</h2>
+        <ul>
+          <li><strong>Revoke Permissions</strong>: You can revoke Storage or Camera permissions at any time in Android Settings &rarr; Apps &rarr; Master Document Reader &rarr; Permissions.</li>
+          <li><strong>Manage Ad Personalization</strong>: You can reset or delete your Android Advertising ID or opt out of personalized ads in Android Settings &rarr; Privacy / Google &rarr; Ads, or via <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</li>
+          <li><strong>Delete Local Data</strong>: You can permanently delete files from the Recycle Bin, or clear all app-private data by uninstalling the App.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Data Security</h2>
+        <p>
+          Because your documents are processed locally on your device, they benefit from your
+          device’s built-in operating system security and app sandboxing. Trashed files in the
+          Recycle Bin are kept in app-private storage inaccessible to ordinary file managers.
+          Network communications performed by integrated SDKs (such as Google AdMob and Sentry)
+          use standard HTTPS encryption.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Children’s Privacy</h2>
+        <p>
+          Master Document Reader is not directed at children under the age of 13, and we do not
+          knowingly collect personal information from children. If you believe a child has provided
+          personal information through any third-party service used by the App, please contact us
+          so we can assist where possible.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates, new
+          features, or legal requirements. Any changes will be posted on this page with an
+          updated “Last Updated” date.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this Privacy Policy, please
+          contact us at:
+        </p>
+        <div class="card">
+          <strong>Developer:</strong> Neel Savsani<br />
+          <strong>App:</strong> Master Document Reader<br />
+          <strong>Email:</strong> <a href="mailto:neelsavsani7@gmail.com">neelsavsani7@gmail.com</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Neel Savsani. All rights reserved. — Master Document Reader
+    </div>
+  </footer>
+</body>
+</html>
